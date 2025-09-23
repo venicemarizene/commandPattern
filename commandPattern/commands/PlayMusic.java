@@ -1,4 +1,5 @@
 package commandPattern.commands;
+
 import commandPattern.Command;
 import commandPattern.devices.MusicPlayer;
 

@@ -21,16 +21,16 @@ public class ViewerApp {
         rc.setCommand(new LightOff(light));
         rc.clickButton();
 
-        rc.setCommand(new IncreaseTemperature(thermostat));
+        rc.setCommand(new IncreaseTemp(thermostat));
         rc.clickButton();
-        rc.setCommand(new DecreaseTemperature(thermostat));
+        rc.setCommand(new DecreaseTemp(thermostat));
         rc.clickButton();
 
-        rc.setCommand(new MusicPlay(music));
+        rc.setCommand(new PlayMusic(music));
         rc.clickButton();
         rc.setCommand(new DecreaseVolume(music));
         rc.clickButton();
-        rc.setCommand(new MusicStop(music));
+        rc.setCommand(new StopMusic(music));
         rc.clickButton();
     }
 }
